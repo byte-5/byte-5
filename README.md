@@ -1,4 +1,4 @@
-##👋 I'm Byte-5
+##👋 I'm AnikSec
 
 Stop pretending. This profile exists to prove skill, not beg for stars.
 
