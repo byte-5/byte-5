@@ -1,63 +1,84 @@
-##👋 I'm AnikSec
+# 👾 ANIKSEC
 
-Stop pretending. This profile exists to prove skill, not beg for stars.
+<div align="center">
 
-🔥 What I Do
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Cybersecurity+Enthusiast;Bash+%7C+Python+%7C+C;Exploring+Linux+%26+Automation;Building+%40AnikSec" />
 
-Programming (Python, C, Bash)
+### `sudo apt install ambition`
 
-Cybersecurity fundamentals (Linux, Networking, Scripting)
+[![GitHub](https://img.shields.io/badge/GitHub-byte--5-181717?style=for-the-badge&logo=github)](https://github.com/byte-5)
+[![Profile](https://img.shields.io/badge/Focus-Cybersecurity-00d9ff?style=for-the-badge)](#)
+[![Learning](https://img.shields.io/badge/Status-Always%20Learning-39ff14?style=for-the-badge)](#)
 
-Electronics & Robotics basics (Arduino, Sensors)
+</div>
 
-Problem-solving > certificates
+---
 
+## 🧠 WHO AM I?
 
-If you're looking for flashy buzzwords, leave. If you want execution, read on.
+I'm **AnikSec**, a technology enthusiast interested in understanding how systems work, building tools and exploring cybersecurity.
 
-🧠 Current Focus
+I enjoy learning through practical experiments, breaking problems down and building projects from scratch.
 
-Writing clean, readable Python (no copy-paste trash)
+- 🔐 Exploring Cybersecurity & Bug Bounty
+- 🐧 Learning Linux and Bash scripting
+- 💻 Programming with Python and C
+- 🤖 Exploring Artificial Intelligence and automation
+- ⚡ Building personal projects and experimenting with hardware
 
-Linux internals & CLI mastery
+## ⚔️ TECH STACK & TOOLS
 
-Networking basics (TCP/IP, DNS, HTTP)
+<div align="center">
 
-Git & GitHub used properly (branches, commits, README discipline)
+### Languages
 
+<img src="https://skillicons.dev/icons?i=python,c,bash" />
 
-🛠 Tech Stack
+### Systems & Development
 
-Languages   : Python, C, Bash
+<img src="https://skillicons.dev/icons?i=linux,kali,git,github,vscode,vim" />
 
-Tools       : Git, Linux, VS Code
+### Exploring
 
-Security    : Kali Linux, Nmap (learning), Burp (basics)
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,docker" />
 
-Hardware    : Arduino, Sensors
+</div>
 
-📌 Projects (No Fake Stuff)
+## 🔥 CURRENT PROJECTS
 
-🔐 Password Strength Checker – Python CLI tool
+| Project | Description |
+|---|---|
+| 🚀 Auto Update | Interactive Bash system updater |
+| 🤖 AnikSec AI | Personal AI assistant concept |
+| 🔐 Cybersecurity Lab | Practical security learning |
 
-🧮 Logic Practice Repo – Small problems solved cleanly
+## 📊 GITHUB STATISTICS
 
-🤖 Arduino Basics – Sensors + simple automation
+<div align="center">
 
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=byte-5&show_icons=true&theme=tokyonight&hide_border=true" />
 
-> If a project is not useful or clean, it does not belong here.
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=byte-5&layout=compact&theme=tokyonight&hide_border=true" />
 
+<img src="https://streak-stats.demolab.com?user=byte-5&theme=tokyonight&hide_border=true" />
 
+</div>
 
-📈 GitHub Rules I Follow
+## 🎯 MY MINDSET
 
-No dead repos
+> Understand the system.  
+> Break the problem.  
+> Build the solution.  
+> Never stop learning.
 
-No auto-generated junk
+---
 
-Commits explain why, not just what
+<div align="center">
 
-README before code
+### ⚡ THE GREATEST COMEBACK
 
+**Learning today. Building tomorrow.**
 
-🎯
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:7B2FF7&height=100&section=footer" />
+
+</div>
